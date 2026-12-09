@@ -1,0 +1,11 @@
+{
+	"site": {
+		"name": "Jeceau",
+		"logo": "icon0.svg",
+		"link": "jeceau.com",
+		"line": "Discover. Design. Develop. Deploy.",
+		"desc": "Jeceau is an independent digital studio crafting thoughtful websites, digital products, and experiences where creativity meets technology.",
+		"mail": "info@jeceau.com"
+	},
+	"page": ["works", "studio", "contact"]
+}

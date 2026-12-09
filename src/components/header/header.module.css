@@ -1,0 +1,26 @@
+.header {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.header figcaption {
+	margin-right: 2rem;
+	font-family: var(--font-bodoni);
+	font-style: italic;
+}
+.header img {
+	width: 2rem;
+}
+.header nav {
+	flex: 1
+}
+.header nav ul {
+	display: flex;
+	justify-content: space-between;
+}
+.header nav ul li {
+	list-style: none;
+	font-size: .65rem;
+	text-transform: uppercase;
+}

@@ -1,0 +1,15 @@
+.main {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+}
+.main h1 {
+	text-transform: uppercase;
+	font-style: italic;
+	font-size: 10rem;
+	font-kerning: auto;
+}
+.main p {
+	font-weight: 100;
+	text-align: right;
+}
