@@ -9,15 +9,15 @@ export default function Home() {
   return (
 		<>
 		<Header />
-			<main className={styles.main}>
-				<Image
-					src={config.site.logo}
-					alt={config.site.name}
-					width={200}
-					height={200}
-				/>
-				<h1>{config.site.name}</h1>
-				<p>{config.site.line}</p>
+		<main className={styles.main}>
+			<Image
+				src={config.site.logo}
+				alt={config.site.name}
+				width={200}
+				height={200}
+			/>
+			<h1>{config.site.name}</h1>
+			<p>{config.site.line}</p>
 		</main>
 		<Footer />
   </>
