@@ -1,3 +1,6 @@
 # JECEAU
 
-Discover. Design. Develop. Deploy.
+Discover. Design. Develop. Deploy.  
+@jeceau / jeceau.com  
+
+
