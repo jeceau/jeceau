@@ -1,17 +1,30 @@
 .main {
 	display: flex;
+	width: 100%;
 	flex-direction: column;
 	justify-content: center;
+	align-items: center;
+	gap: 1rem;
 }
-.main h1 {
-	cursor: default;
-	text-transform: uppercase;
-	font-style: italic;
-	font-size: 10rem;
-	font-kerning: auto;
+
+.socialLinks {
+	display: flex;
+	align-items: center;
+	gap: .5rem;
 }
-.main p {
-	cursor: default;
-	font-weight: 100;
-	text-align: right;
+
+.social {
+	font-size: 1.1rem;
+	transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social:hover,
+.social:focus-visible {
+	color: var(--hue-argen);
+	transform: scale(1.15);
+}
+
+.handle {
+	cursor: pointer;
+	font-size: clamp(1rem, 2vw, 1.15rem);
 }

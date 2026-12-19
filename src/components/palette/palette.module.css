@@ -1,0 +1,55 @@
+.palette {
+	width: 100%;
+	min-width: 0;
+	padding: clamp(1rem, 4vw, 2.5rem) clamp(0.25rem, 1vw, 0.75rem);
+}
+
+.swatches {
+	display: grid;
+	width: 7.625rem;
+	margin-inline: auto;
+	padding-bottom: 0.25rem;
+	grid-template-columns: repeat(3, 2rem);
+	grid-auto-rows: 1.75rem;
+	column-gap: 0.25rem;
+}
+
+.swatch {
+	--row-offset: 0rem;
+	width: 2rem;
+	height: 2rem;
+	border: 0;
+	clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+	background: var(--swatch-color);
+	color: var(--swatch-text);
+	cursor: pointer;
+	transition: filter 160ms ease, transform 160ms ease;
+	transform: translateX(var(--row-offset));
+}
+
+.swatch:hover {
+	filter: brightness(1.08);
+	transform: translateX(var(--row-offset)) scale(1.05);
+}
+
+.swatch:nth-child(n + 4) {
+	--row-offset: 1.125rem;
+}
+
+.swatch:focus-visible {
+	filter: drop-shadow(0 0 0.2rem var(--foreground));
+}
+
+.status {
+	min-height: 1.5em;
+	margin-top: 1rem;
+	text-align: center;
+	font-size: 0.875rem;
+	opacity: 0.75;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.swatch {
+		transition: none;
+	}
+}

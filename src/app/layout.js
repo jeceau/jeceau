@@ -1,4 +1,5 @@
 import config from "@/data/config.json";
+import Background from "@/components/background";
 import { Bodoni_Moda, Inter_Tight } from "next/font/google";
 import "./globals.css";
 
@@ -30,6 +31,7 @@ export default function RootLayout({ children }) {
       <body
         className={`${bodoni.variable} ${inter.variable}`}
       >
+        <Background />
         {children}
       </body>
     </html>

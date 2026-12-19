@@ -3,15 +3,7 @@
 	flex-direction: column;
 	justify-content: center;
 }
-.main h1 {
-	cursor: default;
-	text-transform: uppercase;
-	font-style: italic;
-	font-size: 10rem;
-	font-kerning: auto;
-}
-.main p {
-	cursor: default;
-	font-weight: 100;
-	text-align: right;
+.main article {
+	margin: 0 auto;
+	width: 70%;
 }

@@ -1,0 +1,26 @@
+.section {
+display: flex;
+flex-direction: column;
+}
+
+.section img {
+	width: clamp(4rem, 18vw, 12.5rem);
+	height: auto;
+}
+
+.section h1 {
+	cursor: default;
+	text-transform: uppercase;
+	font-style: italic;
+	font-size: clamp(3rem, 16vw, 10rem);
+	font-kerning: auto;
+	line-height: 0.95;
+	overflow-wrap: anywhere;
+}
+
+.section p {
+	cursor: default;
+	font-weight: 100;
+	text-align: right;
+	font-size: clamp(0.875rem, 2.5vw, 1.25rem);
+}

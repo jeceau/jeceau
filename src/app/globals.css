@@ -1,3 +1,5 @@
+/*Font Icons */
+@import url('@/styles/icons.css');
 /* CSS Reset */
 @layer reset {
   *,
@@ -72,6 +74,7 @@
 	--hue-noire: #111317;
 	--hue-graph: #1C2026;
 	--hue-slate: #343A43;
+	--hue-bleus: #7B95A3;
 	--hue-argen: #B6BDC7;
 	--hue-blanc: #F4F4F2;
 
@@ -98,6 +101,7 @@ body {
 
 body {
 	margin: 0 1rem;
+  isolation: isolate;
   display: flex;
   flex-direction: column;
   align-items: center;

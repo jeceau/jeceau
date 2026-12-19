@@ -1,10 +1,9 @@
 .main {
 	display: flex;
-}
-
-.main {
 	height: 100vh;
+	flex-direction: column;
 	width: 100%;
+	justify-content: center;
 
 }
 .main::before {
@@ -17,3 +16,8 @@
 	opacity: 0.2;
 	z-index: -1;
 }
+.main > article:first-child {
+	width: 50%;
+}
+
+
